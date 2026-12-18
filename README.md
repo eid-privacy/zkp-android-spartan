@@ -1,5 +1,8 @@
 # zkp-android-spartan
 
+> [!WARNING]
+> This repository has been archived. It is read-only and no longer maintained.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23694719.svg)](https://doi.org/10.5281/zenodo.23694719)
 
 An experimental Android app that generates and verifies zero-knowledge proofs (ZKP) on the phone. Circuits are written in [Noir](https://noir-lang.org/) and proved with a [Spartan2](https://github.com/microsoft/Spartan)-style backend ([`eid-privacy/spartan-backend`](https://github.com/eid-privacy/spartan-backend)). The proving code is Rust, and the app calls it from Kotlin through [UniFFI](https://mozilla.github.io/uniffi-rs/).
